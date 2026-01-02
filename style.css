@@ -1,0 +1,31 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #0c0c0c;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.heart {
+    position: absolute;
+    background-image: url("https://cdn-icons-png.flaticon.com/512/2107/2107845.png");
+    background-size: cover;
+    pointer-events: none;
+    transform: translate(-50%, -50%);
+    animation: moveAndFade 1.5s ease-out forwards;
+}
+
+@keyframes moveAndFade {
+    0% {
+        transform: translate(-50%, -50%) rotate(0deg) scale(1);
+        opacity: 1;
+        filter: hue-rotate(0deg);
+    }
+    100% {
+        transform: translate(-50%, -150%) rotate(45deg) scale(0);
+        opacity: 0;
+        filter: hue-rotate(360deg);
+    }
+}
